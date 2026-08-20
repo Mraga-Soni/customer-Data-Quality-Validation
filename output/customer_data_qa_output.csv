@@ -1,0 +1,26 @@
+customer_id,customer_name,email,phone,age,country,signup_date,purchase_amount,status,name_check,email_check,phone_check,age_check,amount_check,status_check,duplicate_name,duplicate_email,anomaly_flag,qa_status
+C001,Rahul Sharma,rahul.sharma@gmail.com,9876543210,25,India,2026-01-05,1299.5,Active,True,True,True,True,True,True,True,True,False,WARNING
+C002,Priya Mehta,priya.mehta@gmail.com,9876543211,31,India,2026-01-07,2499.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C003,Arjun Verma,arjun.verma@gmail.com,9876543212,28,India,2026-01-10,799.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C004,Neha Singh,neha.singh@gmail.com,9876543213,22,India,2026-01-12,1599.0,Inactive,True,True,True,True,True,True,False,False,False,PASS
+C005,Amit Kumar,amit.kumar@gmail.com,9876543214,45,India,2026-01-15,4500.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C006,Sneha Rao,sneha.rao@gmail.com,9876543215,29,India,2026-01-18,999.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C007,Rohit Gupta,rohit.gupta@gmail.com,9876543216,34,India,2026-01-20,1899.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C008,Ananya Joshi,ananya.joshi@gmail.com,9876543217,27,India,2026-01-22,2199.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C009,Vikram Shah,vikram.shah@gmail.com,9876543218,39,India,2026-01-25,3299.0,Inactive,True,True,True,True,True,True,False,False,False,PASS
+C010,Karan Malhotra,karan.malhotra@gmail.com,9876543219,30,India,2026-01-28,1499.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C011,Pooja Jain,pooja.jain@gmail.com,9876543220,26,India,2026-02-01,1799.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C012,Manish Patel,manish.patel@gmail.com,9876543221,41,India,2026-02-03,3999.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C013,Riya Kapoor,riya.kapoor@gmail.com,9876543222,24,India,2026-02-05,-500.0,Active,True,True,True,True,False,True,False,False,False,FAIL
+C014,Ajay Singh,ajay.singh@gmail,9876543223,32,India,2026-02-08,1299.0,Active,True,False,True,True,True,True,False,False,False,FAIL
+C015,,Megha@gmail.com,9876543224,28,India,2026-02-10,999.0,Active,False,True,True,True,True,True,False,True,False,FAIL
+C016,Megha Das,megha@gmail.com,9876543224,28,India,2026-02-10,999.0,Active,True,True,True,True,True,True,False,True,False,WARNING
+C017,Deepak Roy,deepak.roy@gmail.com,9876543225,17,India,2026-02-12,799.0,Active,True,True,True,False,True,True,False,False,False,FAIL
+C018,Shreya Bose,shreya.bose@gmail.com,9876543226,150,India,2026-02-15,1299.0,Active,True,True,True,False,True,True,False,False,False,FAIL
+C019,Varun Nair,varun.nair@gmail.com,9876543227,36,USA,2026-02-18,2499.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C020,Simran Kaur,SIMRAN.KAUR@GMAIL.COM,9876543228,29,India,2026-02-20,1899.0,active,True,True,True,True,True,True,False,False,False,PASS
+C021,Aditya Jain,aditya.jain@gmail.com,9876543229,33,India,2026-02-22,999999.0,Active,True,True,True,True,True,True,False,False,True,WARNING
+C022,Nisha Agarwal,nisha.agarwal@gmail.com,9876543230,27,India,2026-02-25,1599.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C023,Sameer Khan,sameer.khan@gmail.com,9876543231,44,India,2026-02-28,2899.0,Active,True,True,True,True,True,True,False,False,False,PASS
+C024,Rahul Sharma,rahul.sharma@gmail.com,9876543210,25,India,2026-01-05,1299.5,Active,True,True,True,True,True,True,True,True,False,WARNING
+C025,Tanya Gupta,tanya.gupta@gmail.com,9876543232,26,india,2026-03-02,1199.0,Active,True,True,True,True,True,True,False,False,False,PASS

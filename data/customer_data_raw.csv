@@ -1,0 +1,26 @@
+customer_id,customer_name,email,phone,age,country,signup_date,purchase_amount,status
+C001,Rahul Sharma,rahul.sharma@gmail.com,9876543210,25,India,2026-01-05,1299.5,Active
+C002,Priya Mehta,priya.mehta@gmail.com,9876543211,31,India,2026-01-07,2499,Active
+C003,Arjun Verma,arjun.verma@gmail.com,9876543212,28,India,2026-01-10,799,Active
+C004,Neha Singh,neha.singh@gmail.com,9876543213,22,India,2026-01-12,1599,Inactive
+C005,Amit Kumar,amit.kumar@gmail.com,9876543214,45,India,2026-01-15,4500,Active
+C006,Sneha Rao,sneha.rao@gmail.com,9876543215,29,India,2026-01-18,999,Active
+C007,Rohit Gupta,rohit.gupta@gmail.com,9876543216,34,India,2026-01-20,1899,Active
+C008,Ananya Joshi,ananya.joshi@gmail.com,9876543217,27,India,2026-01-22,2199,Active
+C009,Vikram Shah,vikram.shah@gmail.com,9876543218,39,India,2026-01-25,3299,Inactive
+C010,Karan Malhotra,karan.malhotra@gmail.com,9876543219,30,India,2026-01-28,1499,Active
+C011,Pooja Jain,pooja.jain@gmail.com,9876543220,26,India,2026-02-01,1799,Active
+C012,Manish Patel,manish.patel@gmail.com,9876543221,41,India,2026-02-03,3999,Active
+C013,Riya Kapoor,riya.kapoor@gmail.com,9876543222,24,India,2026-02-05,-500,Active
+C014,Ajay Singh,ajay.singh@gmail,9876543223,32,India,2026-02-08,1299,Active
+C015,,Megha@gmail.com,9876543224,28,India,2026-02-10,999,Active
+C016,Megha Das,megha@gmail.com,9876543224,28,India,2026-02-10,999,Active
+C017,Deepak Roy,deepak.roy@gmail.com,9876543225,17,India,2026-02-12,799,Active
+C018,Shreya Bose,shreya.bose@gmail.com,9876543226,150,India,2026-02-15,1299,Active
+C019,Varun Nair,varun.nair@gmail.com,9876543227,36,USA,2026-02-18,2499,Active
+C020,Simran Kaur,SIMRAN.KAUR@GMAIL.COM,9876543228,29,India,2026-02-20,1899,active
+C021,Aditya Jain,aditya.jain@gmail.com,9876543229,33,India,2026-02-22,999999,Active
+C022,Nisha Agarwal,nisha.agarwal@gmail.com,9876543230,27,India,2026-02-25,1599,Active
+C023,Sameer Khan,sameer.khan@gmail.com,9876543231,44,India,2026-02-28,2899,Active
+C024,Rahul Sharma,rahul.sharma@gmail.com,9876543210,25,India,2026-01-05,1299.5,Active
+C025,Tanya Gupta,tanya.gupta@gmail.com,9876543232,26,india,2026-03-02,1199,Active
